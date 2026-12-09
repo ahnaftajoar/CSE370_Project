@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Catalogue | UniMed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">UniMed</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalogue.html" class="active">Medicine Catalogue</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="#">Notifications</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Catalogue Hero -->
+    <section class="catalogue-hero">
+        <h1>Medicine Catalogue</h1>
+        <p>Explore medicines available at your University Medical Centre.</p>
+    </section>
+
+    <!-- Search Section -->
+    <section class="catalogue-section">
+
+        <div class="catalogue-search">
+            <input
+                type="text"
+                id="medicineSearch"
+                placeholder="Search medicine by name or generic name..."
+                onkeyup="searchMedicine()"
+            >
+            <button onclick="searchMedicine()">Search</button>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="category-filters">
+            <button class="filter-btn active"
+                onclick="filterCategory('all', this)">All</button>
+
+            <button class="filter-btn"
+                onclick="filterCategory('Pain Relief', this)">Pain Relief</button>
+
+            <button class="filter-btn"
+                onclick="filterCategory('Antibiotics', this)">Antibiotics</button>
+
+            <button class="filter-btn"
+                onclick="filterCategory('Vitamins', this)">Vitamins</button>
+
+            <button class="filter-btn"
+                onclick="filterCategory('Other', this)">Other</button>
+        </div>
+
+        <!-- Medicine Cards -->
+        <div class="catalogue-grid" id="medicineGrid">
+
+            <div class="catalogue-card"
+                data-category="Pain Relief"
+                data-name="Paracetamol"
+                data-generic="Paracetamol">
+
+                <div class="medicine-icon">💊</div>
+                <h3>Paracetamol</h3>
+                <p class="generic-name">Generic: Paracetamol</p>
+                <p>Category: Pain Relief</p>
+                <span class="stock-status in-stock">In Stock</span>
+            </div>
+
+            <div class="catalogue-card"
+                data-category="Antibiotics"
+                data-name="Amoxicillin"
+                data-generic="Amoxicillin">
+
+                <div class="medicine-icon">💊</div>
+                <h3>Amoxicillin</h3>
+                <p class="generic-name">Generic: Amoxicillin</p>
+                <p>Category: Antibiotics</p>
+                <span class="stock-status low-stock">Low Stock</span>
+            </div>
+
+            <div class="catalogue-card"
+                data-category="Vitamins"
+                data-name="Vitamin C"
+                data-generic="Ascorbic Acid">
+
+                <div class="medicine-icon">🍊</div>
+                <h3>Vitamin C</h3>
+                <p class="generic-name">Generic: Ascorbic Acid</p>
+                <p>Category: Vitamins</p>
+                <span class="stock-status in-stock">In Stock</span>
+            </div>
+
+            <div class="catalogue-card"
+                data-category="Other"
+                data-name="Antacid"
+                data-generic="Antacid">
+
+                <div class="medicine-icon">💊</div>
+                <h3>Antacid</h3>
+                <p class="generic-name">Generic: Antacid</p>
+                <p>Category: Other</p>
+                <span class="stock-status out-stock">Out of Stock</span>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No medicines found.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 UniMed | University Medical Centre</p>
+    </footer>
+
+    <script src="catalogue.js"></script>
+
+</body>
+</html>
