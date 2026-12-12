@@ -68,3 +68,61 @@ function filterCategory(category, button) {
     document.getElementById("noResults").style.display =
         visibleCount === 0 ? "block" : "none";
 }
+
+// Open medicine details popup
+function openMedicineDetails(card) {
+
+    const medicineName = card.dataset.name;
+    const genericName = card.dataset.generic;
+    const category = card.dataset.category;
+
+    const stockElement = card.querySelector(".stock-status");
+    const availability = stockElement.textContent.trim();
+
+    // Display medicine information in the popup
+    document.getElementById("modalMedicineName").textContent = medicineName;
+
+    document.getElementById("modalGenericName").textContent =
+        "Generic name: " + genericName;
+
+    document.getElementById("modalCategory").textContent =
+        "Category: " + category;
+
+    const modalAvailability =
+        document.getElementById("modalAvailability");
+
+    modalAvailability.textContent = availability;
+    modalAvailability.className = stockElement.className;
+
+    // Show the popup
+    document.getElementById("medicineModal").style.display = "flex";
+}
+
+
+// Close medicine details popup
+function closeMedicineDetails() {
+
+    document.getElementById("medicineModal").style.display = "none";
+
+}
+
+
+// Close popup when clicking outside its content
+document.getElementById("medicineModal").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeMedicineDetails();
+    }
+
+});
+
+
+// Close popup when pressing Escape
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeMedicineDetails();
+    }
+
+});
+
