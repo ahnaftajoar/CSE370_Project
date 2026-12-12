@@ -65,7 +65,11 @@
         <!-- Medicine Cards -->
         <div class="catalogue-grid" id="medicineGrid">
 
-            <div class="catalogue-card"
+           <div class="catalogue-card"
+     role="button"
+     tabindex="0"
+     onclick="openMedicineDetails(this)"
+     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openMedicineDetails(this); }"
                 data-category="Pain Relief"
                 data-name="Paracetamol"
                 data-generic="Paracetamol">
@@ -77,7 +81,11 @@
                 <span class="stock-status in-stock">In Stock</span>
             </div>
 
-            <div class="catalogue-card"
+         <div class="catalogue-card"
+     role="button"
+     tabindex="0"
+     onclick="openMedicineDetails(this)"
+     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openMedicineDetails(this); }"
                 data-category="Antibiotics"
                 data-name="Amoxicillin"
                 data-generic="Amoxicillin">
@@ -89,7 +97,11 @@
                 <span class="stock-status low-stock">Low Stock</span>
             </div>
 
-            <div class="catalogue-card"
+           <div class="catalogue-card"
+     role="button"
+     tabindex="0"
+     onclick="openMedicineDetails(this)"
+     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openMedicineDetails(this); }"
                 data-category="Vitamins"
                 data-name="Vitamin C"
                 data-generic="Ascorbic Acid">
@@ -101,7 +113,11 @@
                 <span class="stock-status in-stock">In Stock</span>
             </div>
 
-            <div class="catalogue-card"
+           <div class="catalogue-card"
+     role="button"
+     tabindex="0"
+     onclick="openMedicineDetails(this)"
+     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openMedicineDetails(this); }"
                 data-category="Other"
                 data-name="Antacid"
                 data-generic="Antacid">
