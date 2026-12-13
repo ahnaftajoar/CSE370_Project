@@ -797,3 +797,29 @@ button,
     font-weight: 600;
 }
 
+/* ===== NAVIGATION TEXT CLARITY ===== */
+
+.navbar {
+    background-color: #192B49;
+}
+
+.nav-links a {
+    color: #FFFFFF !important;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    opacity: 1;
+    text-shadow: none;
+    -webkit-font-smoothing: antialiased;
+}
+
+.nav-links a:hover {
+    color: #78A9D4 !important;
+}
+
+.nav-links a.active {
+    color: #78A9D4 !important;
+    font-weight: 700;
+}
+
