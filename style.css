@@ -653,3 +653,86 @@ h1, h2, h3 {
     margin-left: 5px;
 }
 
+
+/* ===== UNIMED NAVY BLUE THEME ===== */
+
+body {
+    background-color: #101D35;
+    color: #EAF2FA;
+}
+
+header {
+    background-color: #192B49;
+}
+
+h1, h2, h3 {
+    color: #EAF2FA;
+}
+
+p {
+    color: #B9CDE3;
+}
+
+/* Main sections */
+.hero,
+.catalogue-hero,
+.availability,
+.recent-medicines,
+.about,
+.contact,
+.catalogue-section {
+    background-color: #101D35;
+}
+
+/* Cards */
+.medicine-card,
+.catalogue-card,
+.availability-card,
+.contact-card {
+    background-color: #192B49;
+    color: #EAF2FA;
+}
+
+/* Navigation links */
+.nav-links a {
+    color: #EAF2FA;
+}
+
+/* Buttons */
+button,
+.view-all-btn {
+    background-color: #78A9D4;
+    color: #101D35;
+}
+
+button:hover,
+.view-all-btn:hover {
+    background-color: #A2C5E5;
+}
+
+/* Search fields */
+input {
+    background-color: #192B49;
+    color: #EAF2FA;
+    border: 1px solid #526B8A;
+}
+
+input::placeholder {
+    color: #B9CDE3;
+}
+
+/* Medicine popup */
+.medicine-modal-content {
+    background-color: #192B49;
+    color: #EAF2FA;
+}
+
+.medicine-modal-content h2,
+.medicine-modal-content p {
+    color: #EAF2FA;
+}
+
+.modal-note {
+    background-color: #263D60;
+    color: #EAF2FA;
+}
